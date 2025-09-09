@@ -114,7 +114,7 @@ const Login: React.FC = () => {
             <div className="text-sm text-gray-600 dark:text-gray-400">
               <p className="mb-2">Demo Credentials:</p>
               <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-3 space-y-1">
-                <p><strong>Admin:</strong> admin@example.com / admin123</p>
+                <p><strong>Admin:</strong> mangal@example.com / mangal123</p>
                 <p><strong>Analyst:</strong> analyst@example.com / analyst123</p>
               </div>
             </div>
